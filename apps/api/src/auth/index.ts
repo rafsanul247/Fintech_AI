@@ -25,7 +25,6 @@ const DEMO_PINS: Record<string, string> = { maya: "1111", daniel: "2222", aisha:
 
 // ---- Credentials ----
 
-/** e.g. "maya" → { username: "maya", password: "maya-demo", pin: "1111" } */
 function demoCredentials(personaId: string) {
   return { username: personaId, password: `${personaId}-demo`, pin: DEMO_PINS[personaId] ?? "0000" };
 }
